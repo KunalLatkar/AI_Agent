@@ -1,0 +1,26 @@
+[
+  {
+    "ticket_id": "INC-20260418052251",
+    "title": "Database Connection Pool Exhausted on orders-service",
+    "severity": "P1",
+    "description": "The database connection pool for the orders-service was exhausted, leading to degraded service. The connection pool size has been increased to 200 as a remediation step.",
+    "status": "open",
+    "created_at": "2026-04-18T05:22:51.131899"
+  },
+  {
+    "ticket_id": "INC-20260418052749",
+    "title": "P1 Incident: Database Connection Pool Exhausted on orders-service",
+    "severity": "P1",
+    "description": "Alert: Database connection pool exhausted on orders-service (100/100 connections used). Health check shows degraded status with 18% error rate. Recent logs confirm 'DB connection pool exhausted' errors. Recent deployment of v4.2.0 (50 minutes before incident) increased concurrent order processing threads, which likely contributed to the issue. Remediation: Increased database connection pool size to 200 for orders-service.",
+    "status": "open",
+    "created_at": "2026-04-18T05:27:49.027481"
+  },
+  {
+    "ticket_id": "INC-20260418070018",
+    "title": "P2 Incident: CPU spike on auth-service",
+    "severity": "P2",
+    "description": "CPU spike to 91% on auth-service. Token validation latency increased 16x. Service scaled to 5 replicas.",
+    "status": "open",
+    "created_at": "2026-04-18T07:00:18.619799"
+  }
+]
